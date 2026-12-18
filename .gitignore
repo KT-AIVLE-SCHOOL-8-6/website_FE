@@ -24,5 +24,6 @@ dist-ssr
 *.sw?
 
 # 환경 변수 (API Key 등)
-.env
+../website_BE/.env
 .env.*
+!.env.development
