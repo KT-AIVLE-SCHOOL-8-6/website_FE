@@ -1,0 +1,20 @@
+/* 헤더 - 본문 - 푸터를 세로로 쌓고, 내용이 짧아도 푸터는 화면 맨 아래에 */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+.layout-main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4) 0;
+}
+
+/* 홈 화면 배경이 헤더 뒤까지 이어지도록 설정 */
+.layout:has(.hero) .layout-main {
+  padding-top: 0;
+}

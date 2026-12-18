@@ -1,0 +1,43 @@
+.mypage {
+  --grid-gap: var(--space-5); /* .book-grid 간격 (BookListPage.css와 같은 값) */
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-block: var(--space-6);
+}
+
+/* 버튼 줄·확인 띠: EditProfileModal에서 씀 (탈퇴 확인은 WithdrawModal 팝업) */
+.mypage-actions {
+  display: flex;
+  flex-wrap: wrap; /* 좁은 화면에서 버튼이 다음 줄로 */
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* 저장 확인 단계: 연한 베이지 띠 안에 질문 + 버튼 */
+.mypage-confirm {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius);
+  background: var(--color-primary-soft);
+}
+
+.mypage-confirm-text {
+  margin-right: auto; /* 질문은 왼쪽, 버튼은 오른쪽 */
+  color: var(--color-primary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.mypage-message {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+/* 하단 회원 탈퇴 버튼: 오른쪽 정렬 */
+.mypage-account-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-3);
+}
