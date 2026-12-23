@@ -1,6 +1,6 @@
 import './Footer.css';
 
-const TEAM_MEMBERS = ['신희진', '전용제', '김건우', '홍수진', '박주영', '이준혁'];
+const TEAM_MEMBERS = ['신희진', '장보경', '고승현', '서승준', '이준혁', '윤찬혁', '이은수'];
 
 function Footer() {
   return (
@@ -8,9 +8,9 @@ function Footer() {
       <div className="footer-inner">
         <div className="footer-info">
           <p className="footer-title">KT AIVLE School</p>
-          <p className="footer-desc">4차 미니프로젝트 · 3반 11조</p>
+          <p className="footer-desc">6차 미니프로젝트 · 3반 8조</p>
           <a
-            href="https://github.com/KT-AIVLE-miniProject-4th/walking_library"
+            href="https://github.com/KT-AIVLE-SCHOOL-8-6"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-link"
